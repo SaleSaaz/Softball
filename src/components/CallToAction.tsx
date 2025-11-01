@@ -8,7 +8,7 @@ const CallToAction = () => {
           READY TO COMPETE?
         </h2>
         <p className="mb-10 font-body text-xl text-primary-foreground/80 md:text-2xl">
-          Join the premier fastpitch softball tournament series
+          Register for the DC34 Invitational today
         </p>
         <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
           <Button 

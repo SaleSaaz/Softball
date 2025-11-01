@@ -17,16 +17,14 @@ const Hero = () => {
         <div className="max-w-5xl text-center animate-fade-in">
           {/* Main Headline */}
           <h1 className="mb-6 font-headline text-7xl font-black uppercase leading-none tracking-tighter text-white md:text-8xl lg:text-9xl">
-            IMPACT
+            DC34
             <br />
-            <span className="text-secondary">CAYMOL</span>
-            <br />
-            FASTPITCH
+            <span className="text-secondary">INVITATIONAL</span>
           </h1>
 
           {/* Subheadline */}
           <p className="mb-8 font-body text-xl font-medium uppercase tracking-wide text-white/90 md:text-2xl">
-            Family • Competition • College Exposure
+            Premier Fastpitch Tournament • Elite Competition
           </p>
 
           {/* CTA Buttons */}
