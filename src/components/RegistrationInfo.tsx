@@ -1,7 +1,10 @@
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
+import { RegistrationDialog } from "@/components/RegistrationDialog";
 import { CheckCircle2 } from "lucide-react";
 
 const RegistrationInfo = () => {
+  const [isDialogOpen, setIsDialogOpen] = useState(false);
   const benefits = [
     "Guaranteed 4-game minimum per team",
     "Championship trophy for division winners",
@@ -69,13 +72,21 @@ const RegistrationInfo = () => {
 
           {/* CTA Buttons */}
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-            <Button variant="hero" size="xl" className="w-full sm:w-auto">
+            <Button 
+              variant="hero" 
+              size="xl" 
+              className="w-full sm:w-auto"
+              onClick={() => setIsDialogOpen(true)}
+            >
               Register Now
             </Button>
             <Button variant="outline" size="xl" className="w-full sm:w-auto">
               Download Rules
             </Button>
           </div>
+
+          {/* Registration Dialog */}
+          <RegistrationDialog open={isDialogOpen} onOpenChange={setIsDialogOpen} />
         </div>
       </div>
     </section>

@@ -1,6 +1,9 @@
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
+import { RegistrationDialog } from "@/components/RegistrationDialog";
 
 const CallToAction = () => {
+  const [isDialogOpen, setIsDialogOpen] = useState(false);
   return (
     <section className="bg-primary py-20 md:py-32">
       <div className="container mx-auto px-4 text-center">
@@ -15,6 +18,7 @@ const CallToAction = () => {
             variant="heroOutline" 
             size="xl"
             className="w-full border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary sm:w-auto"
+            onClick={() => setIsDialogOpen(true)}
           >
             Register Your Team
           </Button>
@@ -22,10 +26,14 @@ const CallToAction = () => {
             variant="secondary" 
             size="xl"
             className="w-full sm:w-auto"
+            onClick={() => setIsDialogOpen(true)}
           >
             Contact Us
           </Button>
         </div>
+
+        {/* Registration Dialog */}
+        <RegistrationDialog open={isDialogOpen} onOpenChange={setIsDialogOpen} />
       </div>
     </section>
   );

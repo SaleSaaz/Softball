@@ -1,7 +1,10 @@
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
+import { RegistrationDialog } from "@/components/RegistrationDialog";
 import heroImage from "@/assets/hero-softball.jpg";
 
 const Hero = () => {
+  const [isDialogOpen, setIsDialogOpen] = useState(false);
   return (
     <section className="relative h-screen w-full overflow-hidden">
       {/* Background Image */}
@@ -33,6 +36,7 @@ const Hero = () => {
               variant="hero" 
               size="xl"
               className="w-full sm:w-auto"
+              onClick={() => setIsDialogOpen(true)}
             >
               View Tournaments
             </Button>
@@ -40,6 +44,7 @@ const Hero = () => {
               variant="heroOutline" 
               size="xl"
               className="w-full sm:w-auto"
+              onClick={() => setIsDialogOpen(true)}
             >
               Register Now
             </Button>
@@ -58,6 +63,9 @@ const Hero = () => {
           <div className="mt-2 h-2 w-2 mx-auto rounded-full bg-white/50" />
         </div>
       </div>
+
+      {/* Registration Dialog */}
+      <RegistrationDialog open={isDialogOpen} onOpenChange={setIsDialogOpen} />
     </section>
   );
 };
